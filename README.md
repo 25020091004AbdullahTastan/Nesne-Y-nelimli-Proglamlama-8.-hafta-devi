@@ -1,0 +1,1 @@
+# Nesne-Y-nelimli-Proglamlama-8.-hafta-devi
